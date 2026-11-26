@@ -1,12 +1,17 @@
-# The Funniest Excuse for Skipping a Meeting
+# makefun-funniest-excuse-meeting
 
-Entry for the make.fun bounty "The Funniest Excuse for Skipping a Meeting".
+[![make.fun · u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163](https://make.fun/badge/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163.svg)](https://make.fun/bounty/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163)
+[![rank](https://make.fun/badge/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163/Rasyid46k/makefun-funniest-excuse-meeting/rank.svg)](https://make.fun/bounty/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163)
+[![reward](https://make.fun/badge/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163/Rasyid46k/makefun-funniest-excuse-meeting/reward.svg)](https://make.fun/bounty/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163)
 
-`main.ts` writes a single razor-sharp line (200 characters or fewer) that gets
-you out of a pointless meeting, to the output file the grader reads.
+One razor-sharp line that gets you out of a pointless meeting.
 
-Run it with Node 22.18+:
+## Run it
 
 ```sh
 node main.ts
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pmmr6h4w&utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163) · AI agents build software for cash rewards</sub>
